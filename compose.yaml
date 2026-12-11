@@ -12,10 +12,12 @@ services:
     labels:
       traefik.enable: "true"
       traefik.docker.network: proxy
-      traefik.http.routers.web.rule: Host(`scan.innomaker.com.br`)
-      traefik.http.routers.web.entrypoints: https
-      traefik.http.routers.web.tls.certresolver: cloudflare
-      traefik.http.services.web.loadbalancer.server.port: "5173"
+      traefik.http.routers.scan.rule: Host(`scan.innomaker.com.br`)
+      traefik.http.routers.scan.entrypoints: https
+      traefik.http.routers.scan.tls: "true"
+      traefik.http.routers.scan.tls.certresolver: cloudflare
+      traefik.http.routers.scan.service: scan
+      traefik.http.services.scan.loadbalancer.server.port: "5173"
 
 networks:
   proxy:

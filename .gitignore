@@ -17,6 +17,11 @@ dist-ssr
 *.local
 
 data/*
+avulso/*
+
+# Python conversion tools
+.venv/
+__pycache__/
 
 # Wrangler / Cloudflare
 .wrangler/
@@ -32,3 +37,4 @@ data/*
 *.njsproj
 *.sln
 *.sw?
+
